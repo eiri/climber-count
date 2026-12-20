@@ -4,6 +4,7 @@ services:
     #   context: .
     # image: climber-count:local
     image: ghcr.io/eiri/climber-count:0.1.16
+    restart: unless-stopped
     env_file: ".env"
     depends_on:
       postgres:
