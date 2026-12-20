@@ -2,6 +2,7 @@
 .env
 .postgres.env
 *.csv
+*.sb
 *.md
 !README.md
 /climber-count
